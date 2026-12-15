@@ -1,87 +1,87 @@
-# Trabalho Prático — Algoritmos e Estruturas de Dados I (2026.2)
+# Coursework — Algorithms and Data Structures I (2026.2)
 
-Implementação completa das **12 estruturas de dados e algoritmos de ordenação** aplicados às **24 situações-problema reais do cotidiano**, conforme o edital do **Prof. Hilson Silva** (Instituto de Ensino Superior iCEV — Engenharia de Software — Turmas ADELLE e SNYDER).
+Complete implementation of **12 data structures and sorting algorithms** applied to **24 real-world scenarios**, following the assignment by **Prof. Hilson Silva** (iCEV Institute of Higher Education, Software Engineering, ADELLE and SNYDER sections).
 
-## Equipe (Dupla)
+## Team
 
-**Curso / Período:** Engenharia de Software — **2º Período (2026.2)** — Turma **SNYDER**.
+**Course and term:** Software Engineering, **second semester (2026.2)**, section **SNYDER**.
 
-- **Cássio Filipe Meireles De Carvalho Braga** (Matrícula: `0031236`) — 6 categorias / 12 aplicações em **Java** (`java(Cássio)/`)
-- **Lukas Souza Melo** (Matrícula: `0031163`) — 6 categorias / 12 aplicações em **C** (`c(Lukas)/`)
+- **Cássio Filipe Meireles De Carvalho Braga** — 6 categories / 12 applications in **Java** (`java(Cássio)/`)
+- **Lukas Souza Melo** — 6 categories / 12 applications in **C** (`c(Lukas)/`)
 
 ---
 
-## Mapa Completo das 12 Categorias e 24 Situações-Problema
+## All 12 categories and 24 scenarios
 
-| # | Categoria | Situação-Problema | Linguagem | Caminho / Classe Principal |
+| # | Category | Scenario | Language | Path / Main class |
 |---|---|---|---|---|
-| 1 | **Fila** | Sistema de Atendimento de uma Clínica Médica (15 pacientes) | Java | `fila.Clinica` (`java(Cássio)/fila/Clinica.java`) |
-| 2 | **Fila** | Fila de Impressão em Laboratório (12 trabalhos + cancelar último) | Java | `fila.FilaImpressao` (`java(Cássio)/fila/FilaImpressao.java`) |
-| 3 | **Pilha** | Sistema de Desfazer (Undo/Redo) em Editor de Texto (12 ações) | C | `c(Lukas)/Pilha/Sistema de Undo.c` |
-| 4 | **Pilha** | Verificação de Expressões com `()`, `[]` e `{}` + posição de erro | C | `c(Lukas)/Pilha/Verificação de Sistemas.c` |
-| 5 | **Lista Encadeada** | Gerenciamento de Playlist de Músicas (12 músicas) | C | `c(Lukas)/Lista_Encadeada/playlist.c` |
-| 6 | **Lista Encadeada** | Controle de Estoque de uma Pequena Loja (simulação de 7 dias) | C | `c(Lukas)/Lista_Encadeada/estoque.c` |
-| 7 | **BST** | Cadastro e Busca de Alunos por Matrícula (20 alunos) | Java | `bst.CadastroAlunos` (`java(Cássio)/bst/CadastroAlunos.java`) |
-| 8 | **BST** | Sistema de Autocomplete de Nomes de Produtos (30 produtos) | Java | `bst.AutocompleteProdutos` (`java(Cássio)/bst/AutocompleteProdutos.java`) |
-| 9 | **AVL** | Índice de CPF para Sistema de RH (25 funcionários) | Java | `avl.IndiceCpf` (`java(Cássio)/avl/IndiceCpf.java`) |
-| 10 | **AVL** | Ranking de Jogadores em Jogo Online (30 jogadores + Top-K) | Java | `avl.RankingJogadores` (`java(Cássio)/avl/RankingJogadores.java`) |
-| 11 | **Grafo** | Roteamento de Entrega de Mercadorias (Lista Adj. + Dijkstra, 10 bairros + CD Central = 11 vértices) | C | `c(Lukas)/Grafo/Entregas.c` |
-| 12 | **Grafo** | Rede de Amizades em Rede Social (15 usuários + BFS graus de separação) | C | `c(Lukas)/Grafo/rede_social.c` |
-| 13 | **Tabela Hash** | Cadastro de Usuários com Login Rápido (20 usuários + hash de senha) | C | `c(Lukas)/Tabela_Hash/login.c` |
-| 14 | **Tabela Hash** | Frequência de palavras em trecho real de *Dom Casmurro* (89 palavras, 69 distintas) | C | `c(Lukas)/Tabela_Hash/frequencia.c` |
-| 15 | **Bubble Sort** | Ordenação de Notas de uma Turma Pequena (20 alunos + estatísticas) | Java | `bubblesort.NotasTurma` (`java(Cássio)/bubblesort/NotasTurma.java`) |
-| 16 | **Bubble Sort** | Ordenação de Produtos por Preço em Vitrine Pequena (12 produtos) | Java | `bubblesort.ProdutosPreco` (`java(Cássio)/bubblesort/ProdutosPreco.java`) |
-| 17 | **Selection Sort** | Seleção dos Melhores Candidatos em Processo Seletivo (15 candidatos) | C | `c(Lukas)/Selection_Sort/processo_seletivo.c` |
-| 18 | **Selection Sort** | Organização de Tarefas por Prioridade 1 a 5 (14 tarefas) | C | `c(Lukas)/Selection_Sort/tarefas.c` |
-| 19 | **Insertion Sort** | Inserção de Novas Cartas em Jogo de Cartas Ordenado (13 cartas) | Java | `insertionsort.JogoCartas` (`java(Cássio)/insertionsort/JogoCartas.java`) |
-| 20 | **Insertion Sort** | Atualização de Ranking de Vendedores do Mês (10 vendedores, 7 dias) | Java | `insertionsort.RankingVendedores` (`java(Cássio)/insertionsort/RankingVendedores.java`) |
-| 21 | **Merge Sort** | Ordenação de Histórico de Transações Bancárias (50 transações) | Java | `mergesort.TransacoesBancarias` (`java(Cássio)/mergesort/TransacoesBancarias.java`) |
-| 22 | **Merge Sort** | Mesclagem de Duas Listas de Contatos Ordenadas (20+20 -> 30 únicos) | Java | `mergesort.MesclagemContatos` (`java(Cássio)/mergesort/MesclagemContatos.java`) |
-| 23 | **Quick Sort** | Catálogo de E-commerce (100 produtos, Mediana-de-3 vs Merge Sort) | C | `c(Lukas)/Quick_Sort/ecommerce.c` |
-| 24 | **Quick Sort** | Classificação de Resultados de Competição Esportiva (Lomuto, 30 atletas, Top 3) | C | `c(Lukas)/Quick_Sort/competicao.c` |
+| 1 | **Queue** | Medical clinic intake system (15 patients) | Java | `fila.Clinica` (`java(Cássio)/fila/Clinica.java`) |
+| 2 | **Queue** | Print queue for a computer lab (12 jobs, with cancellation of the last job) | Java | `fila.FilaImpressao` (`java(Cássio)/fila/FilaImpressao.java`) |
+| 3 | **Stack** | Undo/redo in a text editor (12 actions) | C | `c(Lukas)/Pilha/Sistema de Undo.c` |
+| 4 | **Stack** | Validate expressions containing parentheses, brackets, and braces and report the error position | C | `c(Lukas)/Pilha/Verificação de Sistemas.c` |
+| 5 | **Linked List** | Music playlist management (12 songs) | C | `c(Lukas)/Lista_Encadeada/playlist.c` |
+| 6 | **Linked List** | Small-store inventory management (seven-day simulation) | C | `c(Lukas)/Lista_Encadeada/estoque.c` |
+| 7 | **BST** | Student registration and lookup by enrollment number (20 students) | Java | `bst.CadastroAlunos` (`java(Cássio)/bst/CadastroAlunos.java`) |
+| 8 | **BST** | Product name autocomplete (30 products) | Java | `bst.AutocompleteProdutos` (`java(Cássio)/bst/AutocompleteProdutos.java`) |
+| 9 | **AVL** | Brazilian taxpayer ID (CPF) index for an HR system (25 employees) | Java | `avl.IndiceCpf` (`java(Cássio)/avl/IndiceCpf.java`) |
+| 10 | **AVL** | Online game leaderboard (30 players, plus Top-K) | Java | `avl.RankingJogadores` (`java(Cássio)/avl/RankingJogadores.java`) |
+| 11 | **Graph** | Delivery routing (adjacency list and Dijkstra's algorithm, 10 neighborhoods and one distribution center) | C | `c(Lukas)/Grafo/Entregas.c` |
+| 12 | **Graph** | Social network of friendships (15 users, with BFS for degrees of separation) | C | `c(Lukas)/Grafo/rede_social.c` |
+| 13 | **Hash Table** | User registration and quick login (20 users, with password hashes) | C | `c(Lukas)/Tabela_Hash/login.c` |
+| 14 | **Hash Table** | Word frequencies in an excerpt of *Dom Casmurro* (89 words, 69 unique) | C | `c(Lukas)/Tabela_Hash/frequencia.c` |
+| 15 | **Bubble Sort** | Sort grades for a small class (20 students, plus statistics) | Java | `bubblesort.NotasTurma` (`java(Cássio)/bubblesort/NotasTurma.java`) |
+| 16 | **Bubble Sort** | Sort products by price for a small storefront (15 products) | Java | `bubblesort.ProdutosPreco` (`java(Cássio)/bubblesort/ProdutosPreco.java`) |
+| 17 | **Selection Sort** | Rank candidates in a hiring exercise (20 participants, top five) | C | `c(Lukas)/Selection_Sort/processo_seletivo.c` |
+| 18 | **Selection Sort** | Prioritize tasks from 1 to 5 (14 tasks) | C | `c(Lukas)/Selection_Sort/tarefas.c` |
+| 19 | **Insertion Sort** | Insert new cards into a sorted collection (13 cards) | Java | `insertionsort.JogoCartas` (`java(Cássio)/insertionsort/JogoCartas.java`) |
+| 20 | **Insertion Sort** | Update the monthly seller rankings (10 sellers, seven updates) | Java | `insertionsort.RankingVendedores` (`java(Cássio)/insertionsort/RankingVendedores.java`) |
+| 21 | **Merge Sort** | Sort a bank transaction history (50 transactions) | Java | `mergesort.TransacoesBancarias` (`java(Cássio)/mergesort/TransacoesBancarias.java`) |
+| 22 | **Merge Sort** | Merge two sorted contact lists (20 and 20 entries, 30 unique) | Java | `mergesort.MesclagemContatos` (`java(Cássio)/mergesort/MesclagemContatos.java`) |
+| 23 | **Quick Sort** | E-commerce catalog (100 products, comparing median-of-three and merge sort) | C | `c(Lukas)/Quick_Sort/ecommerce.c` |
+| 24 | **Quick Sort** | Rank sports competition results (Lomuto partition, 30 athletes, top three) | C | `c(Lukas)/Quick_Sort/competicao.c` |
 
 ---
 
-## Estrutura de Diretórios
+## Directory layout
 
 ```text
 trabalho-aed1/
-├── java(Cássio)/               # 6 categorias e 12 aplicações em Java + 7 suítes de testes (107 casos)
-│   ├── apoio/                  # Entrada, validações, dados reproduzíveis e motor de testes
-│   ├── fila/                   # Situações 1 e 2 (Fila Circular, Clínica e Impressão)
-│   ├── bst/                    # Situações 7 e 8 (BST, Cadastro de Alunos e Autocomplete)
-│   ├── avl/                    # Situações 9 e 10 (AVL, Índice de CPF e Ranking de Jogadores)
-│   ├── bubblesort/             # Situações 15 e 16 (Bubble Sort, Notas da Turma e Vitrine)
-│   ├── insertionsort/          # Situações 19 e 20 (Insertion Sort, Jogo de Cartas e Vendedores)
-│   └── mergesort/              # Situações 21 e 22 (Merge Sort, Transações e Mesclagem de Contatos)
-├── c(Lukas)/                   # 6 categorias e 12 aplicações em C com simulações completas
-│   ├── Pilha/                  # Situações 3 e 4 em C (Sistema de Undo e Verificação de Expressões)
-│   ├── Lista_Encadeada/        # Situações 5 e 6 em C (Playlist de Músicas e Controle de Estoque)
-│   ├── Grafo/                  # Situações 11 e 12 em C (Entregas com Dijkstra e Rede Social com BFS)
-│   ├── Tabela_Hash/            # Situações 13 e 14 em C (Login Rápido e Frequência de Palavras)
-│   ├── Selection_Sort/         # Situações 17 e 18 em C (Processo Seletivo e Tarefas por Prioridade)
-│   └── Quick_Sort/             # Situações 23 e 24 em C (E-commerce 100 itens e Competição Esportiva)
+├── java(Cássio)/               # 6 categories and 12 Java applications, plus 7 test suites (107 cases)
+│   ├── apoio/                  # Input, validation, reproducible data, and test runner
+│   ├── fila/                   # Scenarios 1 and 2 (circular queues for a clinic and a print lab)
+│   ├── bst/                    # Scenarios 7 and 8 (BST, student registry and autocomplete)
+│   ├── avl/                    # Scenarios 9 and 10 (AVL, taxpayer ID index and game leaderboard)
+│   ├── bubblesort/             # Scenarios 15 and 16 (bubble sort, grades and storefront)
+│   ├── insertionsort/          # Scenarios 19 and 20 (insertion sort, cards and sellers)
+│   └── mergesort/              # Scenarios 21 and 22 (merge sort, transactions and merged contacts)
+├── c(Lukas)/                   # 6 categories and 12 C applications with full simulations
+│   ├── Pilha/                  # Scenarios 3 and 4 in C (undo system and expression validation)
+│   ├── Lista_Encadeada/        # Scenarios 5 and 6 in C (playlist and inventory management)
+│   ├── Grafo/                  # Scenarios 11 and 12 in C (Dijkstra for deliveries and BFS for a social network)
+│   ├── Tabela_Hash/            # Scenarios 13 and 14 in C (quick login and word frequencies)
+│   ├── Selection_Sort/         # Scenarios 17 and 18 in C (candidate selection and task priorities)
+│   └── Quick_Sort/             # Scenarios 23 and 24 in C (100-item e-commerce catalog and sports competition)
 ├── relatorio/
-│   └── MODELO_RELATORIO.md     # Relatório Técnico Completo (24 situações-problema)
-├── CHECKLIST.md                # Checklist consolidado do projeto
-└── verificar.sh                # Script que compila e executa os 107 testes da parte Java
+│   └── MODELO_RELATORIO.md     # Full technical report (24 scenarios)
+├── CHECKLIST.md                # Consolidated project checklist
+└── verificar.sh                # Script that builds and runs the 107 Java tests
 ```
 
 ---
 
-## Como Compilar e Executar
+## Build and run
 
-### 1. Parte Java (Situações 1, 2, 7, 8, 9, 10, 15, 16, 19, 20, 21 e 22)
+### 1. Java (scenarios 1, 2, 7, 8, 9, 10, 15, 16, 19, 20, 21, and 22)
 
-Requisito: **JDK 17 ou superior**.
+Requires **JDK 17 or later**.
 
-Para compilar e executar todas as 7 suítes de testes automatizados (**107 casos aprovados, 0 pendentes, 0 falhas**):
+To build and run all 7 automated test suites (**107 passed, 0 pending, 0 failed**):
 
 ```bash
 bash verificar.sh
 ```
 
-Para compilar manualmente e executar qualquer uma das 12 aplicações interativas:
+To build manually and run any of the 12 interactive applications:
 
 ```bash
 mkdir -p out
@@ -89,7 +89,7 @@ find 'java(Cássio)' -name '*.java' -print0 | xargs -0 javac -encoding UTF-8 --r
 java -cp out fila.Clinica
 ```
 
-| Suíte de Teste Java | Casos Aprovados (08/11/2026) |
+| Java test suite | Passing cases (November 8, 2026) |
 |---|---:|
 | `apoio.TesteApoio` | 21 OK |
 | `fila.TesteFila` | 16 OK |
@@ -98,24 +98,24 @@ java -cp out fila.Clinica
 | `bst.TesteBST` | 14 OK |
 | `mergesort.TesteMergeSort` | 16 OK |
 | `avl.TesteAVL` | 15 OK |
-| **Total** | **107 OK (0 pendentes, 0 falhas)** |
+| **Total** | **107 passed (0 pending, 0 failed)** |
 
-### 2. Parte C (Situações 3, 4, 5, 6, 11, 12, 13, 14, 17, 18, 23 e 24)
+### 2. C (scenarios 3, 4, 5, 6, 11, 12, 13, 14, 17, 18, 23, and 24)
 
-Requisito: **Compilador C padrão C11 (GCC / Clang)**. Todos os programas possuem menu interativo e uma opção dedicada para rodar a **simulação completa exigida pelo enunciado**.
+Requires a **C11 compiler (GCC or Clang)**. Each program has an interactive menu and a dedicated option for the **full simulation required by the assignment**.
 
-Para compilar os 12 programas sem avisos, executar as 12 simulações e as regressões da auditoria, use **Node.js 18+** e um compilador C11:
+To build all 12 programs without warnings and run all 12 simulations and the audit regression checks, use **Node.js 18+** and a C11 compiler:
 
 ```bash
 node verificar-c.mjs
-# Outro compilador (inclusive Zig, para o qual o script acrescenta "cc"):
+# Use another compiler (the script appends "cc" when using Zig):
 node verificar-c.mjs --cc clang
 node verificar-c.mjs --cc /caminho/para/zig
 ```
 
-A verificação usa uma pasta temporária e retorna código diferente de zero se houver falhas. O teste do contador cobre acentos portugueses em UTF-8, maiúsculas/minúsculas, pontuação, palavras e linhas longas e espalhamento hash; os demais testes incluem distâncias acima de `INT_MAX` e rejeição de `NaN`/infinito. Os programas não dependem do Node.js para uso normal.
+The verification uses a temporary directory and returns a nonzero exit code on failure. The word-count test covers Portuguese accents in UTF-8, letter case, punctuation, long words and lines, and hash distribution. Other tests cover distances above `INT_MAX` and rejection of `NaN` and infinity. Node.js is only needed for verification.
 
-Compilação e execução individuais:
+Build and run programs individually:
 
 ```bash
 gcc -std=c11 -Wall -Wextra -pedantic "c(Lukas)/Pilha/Sistema de Undo.c" -o undo && ./undo
@@ -134,10 +134,10 @@ gcc -std=c11 -Wall -Wextra -pedantic "c(Lukas)/Quick_Sort/competicao.c" -o compe
 
 ---
 
-## Relatório Técnico
+## Technical report
 
-O relatório técnico completo contendo justificativas de escolha, funcionamento interno, análises de complexidade de tempo e espaço, exemplos de entrada/saída, dificuldades encontradas e conclusão para todas as **12 categorias e 24 situações-problema** encontra-se em [`relatorio/MODELO_RELATORIO.md`](relatorio/MODELO_RELATORIO.md), com as versões finais DOCX e PDF na raiz.
+The full technical report in [`relatorio/MODELO_RELATORIO.md`](relatorio/MODELO_RELATORIO.md) covers all **12 categories and 24 scenarios**, including design rationale, implementation details, time and space complexity, sample inputs and outputs, challenges, and conclusions. The final DOCX and PDF versions are in the repository root.
 
-A situação 14 usa o primeiro parágrafo de **Machado de Assis, *Dom Casmurro*, capítulo I (1899)**, conferido na [Wikisource](https://pt.wikisource.org/wiki/Dom_Casmurro/I), com grafia original preservada. A normalização aceita letras ASCII e letras latinas precompostas (incluindo os acentos portugueses em UTF-8), converte maiúsculas em minúsculas e separa palavras por pontuação, hífen ou espaços. A demonstração resulta em **89 palavras, 69 distintas**. O ranking das palavras usa desempate pela ordem dos bytes UTF-8.
+Scenario 14 uses the opening paragraph of **Machado de Assis's *Dom Casmurro*, chapter I (1899)**, verified against [Wikisource](https://pt.wikisource.org/wiki/Dom_Casmurro/I), with the original spelling preserved. Normalization accepts ASCII and precomposed Latin letters, including Portuguese accents in UTF-8. It converts letters to lowercase and splits words at punctuation, hyphens, or spaces. The simulation yields **89 words, 69 unique**. Ties in the word rankings are broken by UTF-8 byte order.
 
-A ficha original preenchida está em [`FICHA_OBRIGATORIA_PREENCHIDA.pdf`](FICHA_OBRIGATORIA_PREENCHIDA.pdf). O enunciado original foi preservado. Para a entrega, envie código-fonte, relatório final e ficha pela plataforma **iCEV Digital**; a submissão no portal não é realizada pelos scripts de verificação.
+The completed original form is in [`FICHA_OBRIGATORIA_PREENCHIDA.pdf`](FICHA_OBRIGATORIA_PREENCHIDA.pdf). The original assignment brief is preserved. To submit the coursework, upload the source code, final report, and form through **iCEV Digital**. The verification scripts do not submit anything to the portal.
